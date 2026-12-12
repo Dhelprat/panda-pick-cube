@@ -1,0 +1,12 @@
+{
+  "experiment": "box_target_strong",
+  "settings": {
+    "assignment": "env_cfg.reward_config.scales.box_target = 40.0"
+  },
+  "num_envs": 4096,
+  "iterations": 1001,
+  "checkpoint": "model_1000.pt",
+  "last_step": 1000,
+  "mean_reward": 4425.36767578125,
+  "training_seconds": 4459
+}
