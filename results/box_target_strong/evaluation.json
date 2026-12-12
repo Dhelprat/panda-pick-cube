@@ -1,0 +1,8 @@
+{
+  "experiment": "box_target_strong",
+  "checkpoint": "model_1000.pt",
+  "episodes": 10,
+  "seed": 42,
+  "grasps": 10,
+  "successes": 10
+}
