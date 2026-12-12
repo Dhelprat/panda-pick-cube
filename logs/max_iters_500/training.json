@@ -1,0 +1,12 @@
+{
+  "experiment": "max_iters_500",
+  "settings": {
+    "MAX_ITERS": 500
+  },
+  "num_envs": 4096,
+  "iterations": 500,
+  "checkpoint": "model_499.pt",
+  "last_step": 499,
+  "mean_reward": 1210.869384765625,
+  "training_seconds": 2282
+}
