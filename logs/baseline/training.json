@@ -1,0 +1,10 @@
+{
+  "experiment": "baseline",
+  "settings": {},
+  "num_envs": 4096,
+  "iterations": 1001,
+  "checkpoint": "model_1000.pt",
+  "last_step": 1000,
+  "mean_reward": 1398.7969970703125,
+  "training_seconds": 4497
+}
