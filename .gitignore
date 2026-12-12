@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+/repeat/
+!/logs/
+!/logs/*/
+!/logs/*/model_*.pt
+!/logs/*/training.log
+!/logs/*/events.out.tfevents.*
+!/results/*/inference.log
+!/results/*/rollout.mp4
