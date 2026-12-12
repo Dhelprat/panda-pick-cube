@@ -1,0 +1,12 @@
+{
+  "experiment": "no_floor_collision_x10",
+  "settings": {
+    "assignment": "env_cfg.reward_config.scales.no_floor_collision = 2.5"
+  },
+  "num_envs": 4096,
+  "iterations": 1001,
+  "checkpoint": "model_1000.pt",
+  "last_step": 1000,
+  "mean_reward": 1676.618408203125,
+  "training_seconds": 4608
+}
