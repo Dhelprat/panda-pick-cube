@@ -1,0 +1,8 @@
+{
+  "experiment": "max_iters_500",
+  "checkpoint": "model_499.pt",
+  "episodes": 10,
+  "seed": 42,
+  "grasps": 10,
+  "successes": 8
+}
